@@ -1,0 +1,25 @@
+# Aurora Audio Player — install with: pip install -r requirements.txt
+
+# ── GUI ──────────────────────────────────────────────────────────────
+PyQt6
+
+# ── Audio backend (required — works without VLC) ─────────────────────
+# pygame provides full playback out of the box (MP3, WAV, OGG, FLAC, etc.)
+pygame>=2.5.0
+
+# ── Optional: higher-quality backend ─────────────────────────────────
+# Uncomment the line below AND install the VLC app from https://videolan.org
+# python-vlc
+
+# ── Metadata ─────────────────────────────────────────────────────────
+mutagen
+
+# ── Database ─────────────────────────────────────────────────────────
+SQLAlchemy
+
+# ── Networking / plugins ─────────────────────────────────────────────
+requests
+feedparser
+
+# ── Image processing (album art icon generation) ─────────────────────
+Pillow
